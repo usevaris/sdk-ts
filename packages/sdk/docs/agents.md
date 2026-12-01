@@ -342,8 +342,8 @@ worker.process("render", (job) =>
 - **Keep every `slug` unique** in the project. Never change an existing slug; it
   is permanent. To replace a service, define a new slug.
 - **Set `price_cents` in US cents.** `3` means three cents per call. Leave it
-  out, or set `0`, for a free service. Agents pay this plus the 5% Varis fee;
-  the provider receives all of it.
+  out, or set `0`, for a free service. Agents pay this plus a 2.5% platform
+  fee; the provider receives 90% of it.
 - **Use only the public API**: `Varis`, `services.define`, `requests.verify`,
   `requests.handleOnServer`, `requests.delegateToWorker`,
   `requests.handleInWorker`, `VarisKeyFetchError`, and the exported types
